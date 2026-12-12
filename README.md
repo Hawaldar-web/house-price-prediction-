@@ -104,20 +104,16 @@ The app runs locally with `streamlit run app.py`; deployment does not require a 
 
 ## GitHub and LinkedIn publishing
 
-1. Run training and launch the app locally; save a screenshot of the app and the generated charts for your portfolio post.
-2. Review `reports/metrics.json` and add the real MAE, RMSE, and R² to your project summary.
-3. To publish manually, create a public GitHub repository, then from this folder run:
+The project is published at [Hawaldar-web/house-price-prediction-](https://github.com/Hawaldar-web/house-price-prediction-). The repository includes the app, trained model, evaluation metrics, charts, and setup instructions.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Build California housing price prediction project"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/house-price-prediction.git
-   git push -u origin main
-   ```
+To work from another computer, clone it first:
 
-4. Share the repository link on LinkedIn with a short description of the problem, model, test metrics, and limitations.
+```bash
+git clone https://github.com/Hawaldar-web/house-price-prediction-.git
+cd house-price-prediction-
+```
+
+After making changes, use `git add`, `git commit`, and `git push` to update your GitHub repository. `PORTFOLIO_SUMMARY.md` includes the project summary and a LinkedIn caption you can adapt.
 
 The small trained model artifact is included so GitHub and deployment installs work immediately. The downloaded training dataset and local virtual environment are excluded by `.gitignore`; the training script recreates the model from the documented public dataset.
 
