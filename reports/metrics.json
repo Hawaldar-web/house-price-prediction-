@@ -1,0 +1,22 @@
+{
+  "model": "Linear Regression",
+  "dataset": "California Housing (scikit-learn)",
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "mae_100k_usd": 0.5332001304956565,
+  "rmse_100k_usd": 0.7455813830127764,
+  "r2": 0.5757877060324508,
+  "target_unit": "$100,000 (dataset target units)"
+}
